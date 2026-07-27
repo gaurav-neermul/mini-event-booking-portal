@@ -1,5 +1,6 @@
 # 🎟️ Mini Event Booking Portal
 
+![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-success?style=for-the-badge&logo=render)
 ![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-Framework-000000?style=for-the-badge&logo=express)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -9,6 +10,18 @@
 
 A full-stack event booking web application built with **Node.js**, **Express.js**, **MySQL**, **HTML**, **CSS**, and **Vanilla JavaScript**. The application enables users to browse available events, make bookings, and manage event information through a responsive web interface.
 
+---
+## 🚀 Live Demo
+
+🌐 **The application is deployed and accessible online:**
+
+**https://mini-event-booking-portal.onrender.com/**
+
+You can explore the application without installing any software locally.
+
+> **Note:** The application is hosted on Render's free tier. If the server has been inactive, the initial request may take **30–60 seconds** while the service starts.
+
+---
 ---
 
 # 📖 Overview
