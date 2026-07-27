@@ -25,7 +25,7 @@ You can explore the application without installing any software locally.
 ---
 
 # 📖 Overview
-
+-
 The **Mini Event Booking Portal** demonstrates how a modern web application integrates a frontend, backend, and relational database.
 
 The project includes:
