@@ -11,15 +11,6 @@
 A full-stack event booking web application built with **Node.js**, **Express.js**, **MySQL**, **HTML**, **CSS**, and **Vanilla JavaScript**. The application enables users to browse available events, make bookings, and manage event information through a responsive web interface.
 
 ---
-## 🚀 Live Demo
-
-🌐 **The application is deployed and accessible online:**
-
-**https://mini-event-booking-portal.onrender.com/**
-
-You can explore the application without installing any software locally.
-
-> **Note:** The application is hosted on Render's free tier. If the server has been inactive, the initial request may take **30–60 seconds** while the service starts.
 
 ---
 ---
