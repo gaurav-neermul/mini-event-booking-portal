@@ -124,7 +124,7 @@ mini_event_booking_portal/
 ## Clone the repository
 
 ```bash
-git clone https://github.com/Gaurav-WB/mini-event-booking-portal.git
+git clone https://github.com/Gaurav-neermul/mini-event-booking-portal.git
 ```
 
 Navigate into the project.
