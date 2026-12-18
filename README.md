@@ -271,7 +271,7 @@ This project is licensed under the MIT License.
 
 **Gaurav Neermul**
 
-- GitHub: https://github.com/gaurav-wb
+- GitHub: https://github.com/gaurav-neermul
 - LinkedIn: https://www.linkedin.com/in/gaurav-neermul-ng/
 
 ---
